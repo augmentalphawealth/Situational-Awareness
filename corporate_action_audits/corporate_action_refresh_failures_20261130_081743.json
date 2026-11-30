@@ -1,0 +1,13 @@
+{
+  "run_time_ist": "2026-11-30T08:17:43.244986+05:30",
+  "failures": [
+    {
+      "Symbol": "BONLON",
+      "reason": "empty_full_history"
+    },
+    {
+      "Symbol": "INTERARCH",
+      "reason": "empty_full_history"
+    }
+  ]
+}
