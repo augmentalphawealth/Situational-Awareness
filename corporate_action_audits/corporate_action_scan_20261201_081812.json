@@ -1,0 +1,19 @@
+{
+  "run_time_ist": "2026-12-01T08:18:12.706611+05:30",
+  "verify_dates": [
+    "2026-11-23",
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30"
+  ],
+  "threshold_pct": 2.0,
+  "symbols_scanned": 2568,
+  "candidate_symbols": [
+    "BONLON",
+    "INTERARCH"
+  ],
+  "candidate_count": 2,
+  "scan_failure_count": 0,
+  "scan_failures": []
+}
