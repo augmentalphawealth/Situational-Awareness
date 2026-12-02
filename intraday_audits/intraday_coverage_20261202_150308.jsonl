@@ -1,0 +1,10 @@
+{"Symbol": "MUKESHB", "Date": "2026-12-02 00:00:00", "Reason": "eligible_current_eq_missing_or_invalid_live_quote"}
+{"Symbol": "NKIND", "Date": "2026-12-02 00:00:00", "Reason": "eligible_current_eq_missing_or_invalid_live_quote"}
+{"Symbol": "SHRIKRISH", "Date": "2026-12-02 00:00:00", "Reason": "eligible_current_eq_missing_or_invalid_live_quote"}
+{"Symbol": "SIMPLXREA", "Date": "2026-12-02 00:00:00", "Reason": "eligible_current_eq_missing_or_invalid_live_quote"}
+{"Symbol": "THACKER", "Date": "2026-12-02 00:00:00", "Reason": "eligible_current_eq_missing_or_invalid_live_quote"}
+{"Date": "2026-12-02 00:00:00", "Reason": "invalid_live_ohlcv", "Symbol": "MUKESHB"}
+{"Date": "2026-12-02 00:00:00", "Reason": "invalid_live_ohlcv", "Symbol": "NKIND"}
+{"Date": "2026-12-02 00:00:00", "Reason": "invalid_live_ohlcv", "Symbol": "SHRIKRISH"}
+{"Date": "2026-12-02 00:00:00", "Reason": "invalid_live_ohlcv", "Symbol": "SIMPLXREA"}
+{"Date": "2026-12-02 00:00:00", "Reason": "invalid_live_ohlcv", "Symbol": "THACKER"}
