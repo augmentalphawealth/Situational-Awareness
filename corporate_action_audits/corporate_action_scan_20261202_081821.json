@@ -1,0 +1,18 @@
+{
+  "run_time_ist": "2026-12-02T08:18:21.906030+05:30",
+  "verify_dates": [
+    "2026-11-25",
+    "2026-11-26",
+    "2026-11-27",
+    "2026-11-30",
+    "2026-12-01"
+  ],
+  "threshold_pct": 2.0,
+  "symbols_scanned": 2569,
+  "candidate_symbols": [
+    "INTERARCH"
+  ],
+  "candidate_count": 1,
+  "scan_failure_count": 0,
+  "scan_failures": []
+}
