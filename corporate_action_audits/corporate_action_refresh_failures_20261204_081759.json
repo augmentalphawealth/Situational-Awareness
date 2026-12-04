@@ -1,0 +1,9 @@
+{
+  "run_time_ist": "2026-12-04T08:17:59.115917+05:30",
+  "failures": [
+    {
+      "Symbol": "INTERARCH",
+      "reason": "empty_full_history"
+    }
+  ]
+}
