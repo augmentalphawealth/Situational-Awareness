@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-09",
+  "time_ist": "03:03 PM IST",
+  "status": "LIVE_INTRADAY",
+  "nse_current_eq_symbols": 2436,
+  "eligible_symbols_with_history": 2435,
+  "current_eq_without_history": 1,
+  "historical_not_current_eq": 142,
+  "valid_live_quotes": 2427,
+  "missing_or_invalid_live_quotes": 8,
+  "coverage": 0.996715,
+  "minimum_coverage": 0.8,
+  "critical_missing": [],
+  "quote_failure_records": 8,
+  "live_aggregate_file": "live_intraday_aggregate.csv",
+  "composite_score": 53,
+  "volume_ratio": 1.3406412434528752,
+  "intraday_volume_points": 6,
+  "daily_t3_breakouts": 15,
+  "daily_t3_wins": 13,
+  "t3_breakouts_5d_for_score": 124,
+  "t3_wins_5d_for_score": 63
+}
