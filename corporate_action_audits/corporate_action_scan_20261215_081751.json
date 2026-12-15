@@ -1,0 +1,16 @@
+{
+  "run_time_ist": "2026-12-15T08:17:51.729438+05:30",
+  "verify_dates": [
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14"
+  ],
+  "threshold_pct": 2.0,
+  "symbols_scanned": 2586,
+  "candidate_symbols": [],
+  "candidate_count": 0,
+  "scan_failure_count": 0,
+  "scan_failures": []
+}
