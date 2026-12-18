@@ -1,0 +1,18 @@
+{
+  "run_time_ist": "2026-12-18T08:18:12.281136+05:30",
+  "verify_dates": [
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+  ],
+  "threshold_pct": 2.0,
+  "symbols_scanned": 2593,
+  "candidate_symbols": [
+    "CHOICEIN"
+  ],
+  "candidate_count": 1,
+  "scan_failure_count": 0,
+  "scan_failures": []
+}
