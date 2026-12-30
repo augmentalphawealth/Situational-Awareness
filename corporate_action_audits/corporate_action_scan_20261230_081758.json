@@ -1,0 +1,18 @@
+{
+  "run_time_ist": "2026-12-30T08:17:58.992424+05:30",
+  "verify_dates": [
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29"
+  ],
+  "threshold_pct": 2.0,
+  "symbols_scanned": 2611,
+  "candidate_symbols": [
+    "IOC"
+  ],
+  "candidate_count": 1,
+  "scan_failure_count": 0,
+  "scan_failures": []
+}
